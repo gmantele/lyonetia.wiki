@@ -17,6 +17,6 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 2 (100%) |
-| **Total duration**        | 0.01006867s |
-| **Average test duration** | 5.034335ms |
-| **Execution date (UTC)**  | Dec 15, 2021 4:44:17 PM |
+| **Total duration**        | 0.008537159s |
+| **Average test duration** | 4.268579ms |
+| **Execution date (UTC)**  | Dec 15, 2021 5:04:48 PM |
