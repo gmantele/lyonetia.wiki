@@ -18,9 +18,9 @@
 | GLOBAL RESULT             | 7 FAILED |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 29 (80%) |
-| **Total duration**        | 0.12595086s |
-| **Average test duration** | 3.498635ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.1591827s |
+| **Average test duration** | 4.421741ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 
 
 ## Validation tests
@@ -59,7 +59,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.304103ms
+  * **Duration:** 0.341216ms
 
   * **Status:** FAILED
 
@@ -89,7 +89,7 @@
 
 * **Test:**
 
-  * **Duration:** 1.090912ms
+  * **Duration:** 1.321961ms
 
   * **Status:** FAILED
 
@@ -119,7 +119,7 @@
 
 * **Test:**
 
-  * **Duration:** 1.212615ms
+  * **Duration:** 1.334662ms
 
   * **Status:** FAILED
 
@@ -153,7 +153,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.359204ms
+  * **Duration:** 0.563126ms
 
   * **Status:** FAILED
 
@@ -189,7 +189,7 @@
 
 * **Test:**
 
-  * **Duration:** 1.196314ms
+  * **Duration:** 0.285014ms
 
   * **Status:** FAILED
 
@@ -219,7 +219,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.702708ms
+  * **Duration:** 1.06195ms
 
   * **Status:** FAILED
 
@@ -249,7 +249,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.713908ms
+  * **Duration:** 0.946544ms
 
   * **Status:** FAILED
 
@@ -277,9 +277,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 17 (100%) |
-| **Total duration**        | 0.005681466s |
-| **Average test duration** | 0.334203ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.006140486s |
+| **Average test duration** | 0.361205ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # 2. WHERE
 
 
@@ -300,9 +300,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 10 (100%) |
-| **Total duration**        | 0.003093236s |
-| **Average test duration** | 0.309323ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.003678471s |
+| **Average test duration** | 0.367847ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # 3. Math functions
 
 
@@ -323,9 +323,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 2 (100%) |
-| **Total duration**        | 0.003220438s |
-| **Average test duration** | 1.610219ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.003782677s |
+| **Average test duration** | 1.891338ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # 4. Aggregate functions
 
 
@@ -346,9 +346,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.026361208s |
-| **Average test duration** | 8.787069ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.03149527s |
+| **Average test duration** | 10.498422ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # Optional 1 - Geometries
 
 
@@ -369,9 +369,9 @@
 | GLOBAL RESULT             | 5 FAILED |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 28 (84%) |
-| **Total duration**        | 0.015603182s |
-| **Average test duration** | 0.472823ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.016477171s |
+| **Average test duration** | 0.499308ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 
 
 ## Validation tests
@@ -408,7 +408,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.429705ms
+  * **Duration:** 0.452821ms
 
   * **Status:** FAILED
 
@@ -439,7 +439,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.363805ms
+  * **Duration:** 0.416219ms
 
   * **Status:** FAILED
 
@@ -469,7 +469,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.339704ms
+  * **Duration:** 0.402419ms
 
   * **Status:** FAILED
 
@@ -500,7 +500,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.287403ms
+  * **Duration:** 0.333116ms
 
   * **Status:** FAILED
 
@@ -530,7 +530,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.188402ms
+  * **Duration:** 0.20591ms
 
   * **Status:** FAILED
 
@@ -558,9 +558,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 1 (100%) |
-| **Total duration**        | 6.64608E-4s |
-| **Average test duration** | 0.664608ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 8.43139E-4s |
+| **Average test duration** | 0.843139ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # Optional 3. String functions and operators
 
 
@@ -581,9 +581,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 8.03409E-4s |
-| **Average test duration** | 0.267803ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 8.80941E-4s |
+| **Average test duration** | 0.293647ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # Optional 4 - Common Table Expressions
 
 
@@ -604,9 +604,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.001989923s |
-| **Average test duration** | 0.663307ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.005638662s |
+| **Average test duration** | 1.879554ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # Optional 5 - Set operators
 
 
@@ -627,9 +627,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 10 (100%) |
-| **Total duration**        | 0.006236773s |
-| **Average test duration** | 0.623677ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.014484672s |
+| **Average test duration** | 1.448467ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # Optional 6 - Type operations
 
 
@@ -650,9 +650,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 7 (100%) |
-| **Total duration**        | 0.003543841s |
-| **Average test duration** | 0.506263ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.012597087s |
+| **Average test duration** | 1.799583ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # Optional 7 - Conditional functions.
 
 
@@ -673,9 +673,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 4 (100%) |
-| **Total duration**        | 0.001180214s |
-| **Average test duration** | 0.295053ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.001041649s |
+| **Average test duration** | 0.260412ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # Optional 8 - Unit operations.
 
 
@@ -696,9 +696,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 2 (100%) |
-| **Total duration**        | 7.68709E-4s |
-| **Average test duration** | 0.384354ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 8.5964E-4s |
+| **Average test duration** | 0.42982ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # Optional 9 - Cardinality
 
 
@@ -719,9 +719,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.005694266s |
-| **Average test duration** | 1.898088ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 7.54235E-4s |
+| **Average test duration** | 0.251411ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
 # Extra 1 - ESO's Obscore queries sample
 
 
@@ -742,6 +742,6 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 44 (100%) |
-| **Total duration**        | 0.042312097s |
-| **Average test duration** | 0.961638ms |
-| **Execution date (UTC)**  | Jan 23, 2023 1:12:23 PM |
+| **Total duration**        | 0.07190775s |
+| **Average test duration** | 1.634267ms |
+| **Execution date (UTC)**  | Jan 23, 2023 1:16:50 PM |
