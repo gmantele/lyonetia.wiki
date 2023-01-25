@@ -10,17 +10,17 @@
 | **Publisher**       | [Heidelberg GAVO Data Center](http://dc.g-vo.org) |
 | **Contact**         | [Jon Juaristi Campillo](mailto:juaristi@uni-heidelberg.de) |
 | **Description**     | ADQL whitespace and related trivial syntax test queries |
-| **Available tests** | 36 |
+| **Available tests** | 37 |
 
 
 ## Summary
 
-| GLOBAL RESULT             | 7 FAILED |
+| GLOBAL RESULT             | 4 FAILED |
 | ------------------------- | ------------------------------------------------------------ |
-| **Successful tests**      | 29 (80%) |
-| **Total duration**        | 0.14479136s |
-| **Average test duration** | 4.021982ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Successful tests**      | 33 (89%) |
+| **Total duration**        | 0.1481381s |
+| **Average test duration** | 4.003732ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 
 
 ## Validation tests
@@ -29,108 +29,14 @@
 
 |    #    |                    UUID                    |    Status    |
 | :-----: | :----------------------------------------: | :----------: |
-| [9](#9) | [118c7d86-4509-11e6-b60c-9d2c33f9b7a2](#9) | [FAILED](#9) |
-| [10](#10) | [1aa0786e-4509-11e6-b60c-9d2c33f9b7a2](#10) | [FAILED](#10) |
-| [11](#11) | [e48c4834-450d-11e6-b20b-6d529bdffd4c](#11) | [FAILED](#11) |
-| [23](#23) | [d4c3a72c-4458-11e6-96e2-28b2bdcff70b](#23) | [FAILED](#23) |
-| [24](#24) | [dbef92f4-4458-11e6-96e2-28b2bdcff70b](#24) | [FAILED](#24) |
-| [31](#31) | [1f5d27dc-450c-11e6-8564-332de33a5c03](#31) | [FAILED](#31) |
-| [35](#35) | [a66c56e6-f18d-11e8-96df-28d244962af0](#35) | [FAILED](#35) |
+| [24](#24) | [d4c3a72c-4458-11e6-96e2-28b2bdcff70b](#24) | [FAILED](#24) |
+| [25](#25) | [dbef92f4-4458-11e6-96e2-28b2bdcff70b](#25) | [FAILED](#25) |
+| [32](#32) | [1f5d27dc-450c-11e6-8564-332de33a5c03](#32) | [FAILED](#32) |
+| [36](#36) | [a66c56e6-f18d-11e8-96df-28d244962af0](#36) | [FAILED](#36) |
 
 
 
-### 9
-
-* **UUID:** `118c7d86-4509-11e6-b60c-9d2c33f9b7a2`
-
-* **Description:**
-
-  > Simple whitespace predicates
-
-* **Query:**
-
-  ```sql
-  select x from y where CENTROID( 3 )=x
-  ```
-
-* **ADQL version:** v2.1
-
-* **Expected:** success
-
-* **Test:**
-
-  * **Duration:** 0.322121ms
-
-  * **Status:** FAILED
-
-  * **Error:**
-
-    > Parsing error:  Encountered "3". Was expecting one of: "BOX" "CENTROID" "CIRCLE" "POINT" "POLYGON" "REGION" "CAST" "\"" <REGULAR_IDENTIFIER_CANDIDATE> <REGULAR_IDENTIFIER_CANDIDATE> 
-
-
-
-### 10
-
-* **UUID:** `1aa0786e-4509-11e6-b60c-9d2c33f9b7a2`
-
-* **Description:**
-
-  > Invalid simple whitespace predicates
-
-* **Query:**
-
-  ```sql
-  select x from y where COUNT( * ) > 5
-  ```
-
-* **ADQL version:** v2.1
-
-* **Expected:** failure
-
-* **Test:**
-
-  * **Duration:** 1.212577ms
-
-  * **Status:** FAILED
-
-  * **Error:**
-
-    > Unexpected test result.
-
-
-
-### 11
-
-* **UUID:** `e48c4834-450d-11e6-b20b-6d529bdffd4c`
-
-* **Description:**
-
-  > misc bad queries for error message optimization
-
-* **Query:**
-
-  ```sql
-  SELECT POINT( 'junk' , 3, 4) FROM z
-  ```
-
-* **ADQL version:** v2.1
-
-* **Expected:** success
-
-* **Test:**
-
-  * **Duration:** 1.347786ms
-
-  * **Status:** FAILED
-
-  * **Error:**
-
-    > Parsing error: 1 unsupported expressions!
-    >   - Incorrect syntax: "junk" was unexpected! Expected syntax: "[(ECLIPTIC|FK4|FK5|J2000|GALACTIC|ICRS|UNKNOWNFRAME)] [(BARYCENTER|GEOCENTER|HELIOCENTER|LSR|TOPOCENTER|RELOCATABLE|UNKNOWNREFPOS)] [(CARTESIAN2|CARTESIAN3|SPHERICAL2)]" ; an empty string is also allowed and will be interpreted as the coordinate system locally used.
-
-
-
-### 23
+### 24
 
 * **UUID:** `d4c3a72c-4458-11e6-96e2-28b2bdcff70b`
 
@@ -153,7 +59,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.424027ms
+  * **Duration:** 0.425337ms
 
   * **Status:** FAILED
 
@@ -163,7 +69,7 @@
 
 
 
-### 24
+### 25
 
 * **UUID:** `dbef92f4-4458-11e6-96e2-28b2bdcff70b`
 
@@ -189,7 +95,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.292518ms
+  * **Duration:** 0.390333ms
 
   * **Status:** FAILED
 
@@ -199,7 +105,7 @@
 
 
 
-### 31
+### 32
 
 * **UUID:** `1f5d27dc-450c-11e6-8564-332de33a5c03`
 
@@ -219,7 +125,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.726647ms
+  * **Duration:** 1.018487ms
 
   * **Status:** FAILED
 
@@ -229,7 +135,7 @@
 
 
 
-### 35
+### 36
 
 * **UUID:** `a66c56e6-f18d-11e8-96df-28d244962af0`
 
@@ -249,7 +155,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.78065ms
+  * **Duration:** 0.802468ms
 
   * **Status:** FAILED
 
@@ -277,9 +183,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 17 (100%) |
-| **Total duration**        | 0.005285637s |
-| **Average test duration** | 0.310919ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.006553364s |
+| **Average test duration** | 0.385492ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # 2. WHERE
 
 
@@ -300,9 +206,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 10 (100%) |
-| **Total duration**        | 0.003449621s |
-| **Average test duration** | 0.344962ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.003807327s |
+| **Average test duration** | 0.380732ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # 3. Math functions
 
 
@@ -323,9 +229,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 2 (100%) |
-| **Total duration**        | 0.003712238s |
-| **Average test duration** | 1.856119ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.003904535s |
+| **Average test duration** | 1.952267ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # 4. Aggregate functions
 
 
@@ -346,9 +252,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.029090961s |
-| **Average test duration** | 9.696987ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.0314448s |
+| **Average test duration** | 10.481599ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # 5. ORDER BY
 
 
@@ -369,9 +275,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.001248581s |
-| **Average test duration** | 0.416193ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.001649042s |
+| **Average test duration** | 0.54968ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # Optional 1 - Geometries
 
 
@@ -389,12 +295,12 @@
 
 ## Summary
 
-| GLOBAL RESULT             | 5 FAILED |
+| GLOBAL RESULT             | 3 FAILED |
 | ------------------------- | ------------------------------------------------------------ |
-| **Successful tests**      | 28 (84%) |
-| **Total duration**        | 0.017307503s |
-| **Average test duration** | 0.524469ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Successful tests**      | 30 (90%) |
+| **Total duration**        | 0.019227752s |
+| **Average test duration** | 0.582659ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 
 
 ## Validation tests
@@ -404,9 +310,7 @@
 |    #    |                    UUID                    |    Status    |
 | :-----: | :----------------------------------------: | :----------: |
 | [1](#1) | [ccd99070-4508-11e6-b60c-9d2c33f9b7a2](#1) | [FAILED](#1) |
-| [8](#8) | [052cd50e-4509-11e6-b60c-9d2c33f9b7a2](#8) | [FAILED](#8) |
 | [12](#12) | [898cf934-450c-11e6-8564-332de33a5c03](#12) | [FAILED](#12) |
-| [13](#13) | [dfd90750-450d-11e6-b20b-6d529bdffd4c](#13) | [FAILED](#13) |
 | [21](#21) | [b8bca746-4cfe-11e6-b1bc-3d3af74034fa](#21) | [FAILED](#21) |
 
 
@@ -431,7 +335,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.396625ms
+  * **Duration:** 0.47504ms
 
   * **Status:** FAILED
 
@@ -439,36 +343,6 @@
 
     > Parsing error:  Encountered "NULL". Was expecting one of: "(" "+" "-" "AVG" "MAX" "MIN" "SUM" "COUNT" "\'" <SCIENTIFIC_NUMBER> <UNSIGNED_FLOAT> <UNSIGNED_INTEGER> "\"" <REGULAR_IDENTIFIER_CANDIDATE> <REGULAR_IDENTIFIER_CANDIDATE> 
     > (HINT: "NULL" is a reserved ADQL word in v2.1. To use it as a column/table/schema name/alias, write it between double quotes.)
-
-
-
-### 8
-
-* **UUID:** `052cd50e-4509-11e6-b60c-9d2c33f9b7a2`
-
-* **Description:**
-
-  > Invalid simple geometry predicates
-
-* **Query:**
-
-  ```sql
-  select x from y where Point(2,3)=x
-  ```
-
-* **ADQL version:** v2.1
-
-* **Expected:** failure
-
-* **Test:**
-
-  * **Duration:** 0.393625ms
-
-  * **Status:** FAILED
-
-  * **Error:**
-
-    > Unexpected test result.
 
 
 
@@ -492,7 +366,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.333021ms
+  * **Duration:** 1.306012ms
 
   * **Status:** FAILED
 
@@ -500,36 +374,6 @@
 
     > Parsing error: 1 unsupported expressions!
     >   - Incorrect syntax: "QUARK" was unexpected! Expected syntax: "[(ECLIPTIC|FK4|FK5|J2000|GALACTIC|ICRS|UNKNOWNFRAME)] [(BARYCENTER|GEOCENTER|HELIOCENTER|LSR|TOPOCENTER|RELOCATABLE|UNKNOWNREFPOS)] [(CARTESIAN2|CARTESIAN3|SPHERICAL2)]" ; an empty string is also allowed and will be interpreted as the coordinate system locally used.
-
-
-
-### 13
-
-* **UUID:** `dfd90750-450d-11e6-b20b-6d529bdffd4c`
-
-* **Description:**
-
-  > misc bad queries for error message optimization
-
-* **Query:**
-
-  ```sql
-  select POINT(3,4) FROM z
-  ```
-
-* **ADQL version:** v2.1
-
-* **Expected:** failure
-
-* **Test:**
-
-  * **Duration:** 0.285718ms
-
-  * **Status:** FAILED
-
-  * **Error:**
-
-    > Unexpected test result.
 
 
 
@@ -553,7 +397,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.230315ms
+  * **Duration:** 0.22862ms
 
   * **Status:** FAILED
 
@@ -581,9 +425,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 1 (100%) |
-| **Total duration**        | 6.72443E-4s |
-| **Average test duration** | 0.672443ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 8.08669E-4s |
+| **Average test duration** | 0.808669ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # Optional 3. String functions and operators
 
 
@@ -604,9 +448,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 7.83851E-4s |
-| **Average test duration** | 0.261283ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.00105119s |
+| **Average test duration** | 0.350396ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # Optional 4 - Common Table Expressions
 
 
@@ -627,9 +471,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.003998557s |
-| **Average test duration** | 1.332852ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.003563805s |
+| **Average test duration** | 1.187935ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # Optional 5 - Set operators
 
 
@@ -650,9 +494,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 10 (100%) |
-| **Total duration**        | 0.012837621s |
-| **Average test duration** | 1.283762ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.011835013s |
+| **Average test duration** | 1.183501ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # Optional 6 - Type operations
 
 
@@ -673,9 +517,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 7 (100%) |
-| **Total duration**        | 0.002792679s |
-| **Average test duration** | 0.398954ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.004834514s |
+| **Average test duration** | 0.690644ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # Optional 7 - Conditional functions.
 
 
@@ -696,9 +540,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 4 (100%) |
-| **Total duration**        | 9.13758E-4s |
-| **Average test duration** | 0.228439ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.003998444s |
+| **Average test duration** | 0.999611ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # Optional 8 - Unit operations.
 
 
@@ -719,9 +563,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 2 (100%) |
-| **Total duration**        | 7.25347E-4s |
-| **Average test duration** | 0.362673ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.001031388s |
+| **Average test duration** | 0.515694ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # Optional 9 - Cardinality
 
 
@@ -742,9 +586,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 6.47842E-4s |
-| **Average test duration** | 0.215947ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 9.38481E-4s |
+| **Average test duration** | 0.312827ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
 # Extra 1 - ESO's Obscore queries sample
 
 
@@ -765,6 +609,6 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 44 (100%) |
-| **Total duration**        | 0.067448914s |
-| **Average test duration** | 1.532929ms |
-| **Execution date (UTC)**  | Jan 23, 2023 2:59:50 PM |
+| **Total duration**        | 0.048675776s |
+| **Average test duration** | 1.106267ms |
+| **Execution date (UTC)**  | Jan 25, 2023 11:23:12 AM |
