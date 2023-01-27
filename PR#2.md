@@ -10,17 +10,17 @@
 | **Publisher**       | [Heidelberg GAVO Data Center](http://dc.g-vo.org) |
 | **Contact**         | [Jon Juaristi Campillo](mailto:juaristi@uni-heidelberg.de) |
 | **Description**     | ADQL whitespace and related trivial syntax test queries |
-| **Available tests** | 37 |
+| **Available tests** | 34 |
 
 
 ## Summary
 
-| GLOBAL RESULT             | 4 FAILED |
+| GLOBAL RESULT             | 1 FAILED |
 | ------------------------- | ------------------------------------------------------------ |
-| **Successful tests**      | 33 (89%) |
-| **Total duration**        | 0.12239614s |
-| **Average test duration** | 3.308003ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Successful tests**      | 33 (97%) |
+| **Total duration**        | 0.16029279s |
+| **Average test duration** | 4.714493ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:56 PM |
 
 
 ## Validation tests
@@ -29,113 +29,11 @@
 
 |    #    |                    UUID                    |    Status    |
 | :-----: | :----------------------------------------: | :----------: |
-| [24](#24) | [d4c3a72c-4458-11e6-96e2-28b2bdcff70b](#24) | [FAILED](#24) |
-| [25](#25) | [dbef92f4-4458-11e6-96e2-28b2bdcff70b](#25) | [FAILED](#25) |
-| [32](#32) | [1f5d27dc-450c-11e6-8564-332de33a5c03](#32) | [FAILED](#32) |
-| [36](#36) | [a66c56e6-f18d-11e8-96df-28d244962af0](#36) | [FAILED](#36) |
+| [33](#33) | [a66c56e6-f18d-11e8-96df-28d244962af0](#33) | [FAILED](#33) |
 
 
 
-### 24
-
-* **UUID:** `d4c3a72c-4458-11e6-96e2-28b2bdcff70b`
-
-* **Description:**
-
-  > Various join forms
-
-* **Query:**
-
-  ```sql
-  select x from t1 INNER JOIN (t2
-  		JOIN
-  
-  		t3)
-  ```
-
-* **ADQL version:** v2.1
-
-* **Expected:** success
-
-* **Test:**
-
-  * **Duration:** 0.388898ms
-
-  * **Status:** FAILED
-
-  * **Error:**
-
-    > Parsing error:  Encountered ")". Was expecting one of: "." "AS" "ON" "USING" "\"" <REGULAR_IDENTIFIER_CANDIDATE> 
-
-
-
-### 25
-
-* **UUID:** `dbef92f4-4458-11e6-96e2-28b2bdcff70b`
-
-* **Description:**
-
-  > Various join forms
-
-* **Query:**
-
-  ```sql
-  select x from (
-  		t1 JOIN t4
-  
-  		) FULL OUTER JOIN (
-  		t2 JOIN t3
-  
-  		)
-  ```
-
-* **ADQL version:** v2.1
-
-* **Expected:** success
-
-* **Test:**
-
-  * **Duration:** 0.352398ms
-
-  * **Status:** FAILED
-
-  * **Error:**
-
-    > Parsing error:  Encountered ")". Was expecting one of: "." "AS" "ON" "USING" "\"" <REGULAR_IDENTIFIER_CANDIDATE> 
-
-
-
-### 32
-
-* **UUID:** `1f5d27dc-450c-11e6-8564-332de33a5c03`
-
-* **Description:**
-
-  > subqueries join
-
-* **Query:**
-
-  ```sql
-  select * from ( select * from urks.a, b, ( select * from c, monk.d ) as q ) as r join ( select * from x, y ) as p
-  ```
-
-* **ADQL version:** v2.1
-
-* **Expected:** success
-
-* **Test:**
-
-  * **Duration:** 0.998494ms
-
-  * **Status:** FAILED
-
-  * **Error:**
-
-    > Parsing error:  Encountered "<EOF>". Was expecting one of: "ON" "USING" 
-
-
-
-### 36
+### 33
 
 * **UUID:** `a66c56e6-f18d-11e8-96df-28d244962af0`
 
@@ -155,7 +53,7 @@
 
 * **Test:**
 
-  * **Duration:** 2.137487ms
+  * **Duration:** 0.853904ms
 
   * **Status:** FAILED
 
@@ -183,18 +81,41 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 17 (100%) |
-| **Total duration**        | 0.005935264s |
-| **Average test duration** | 0.349133ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
-# 2. WHERE
+| **Total duration**        | 0.009397645s |
+| **Average test duration** | 0.552802ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:56 PM |
+# 2. FROM
 
 
 ## About the validation set
 
 | _Key_               | _Value_                                                      |
 | ------------------- | ------------------------------------------------------------ |
-| **Title**           | 2. WHERE |
-| **Origin**          | File (/home/runner/work/lyonetia/lyonetia/src/adql/ivoa/2_where.xml) |
+| **Title**           | 2. FROM |
+| **Origin**          | File (/home/runner/work/lyonetia/lyonetia/src/adql/ivoa/2_from.xml) |
+| **Publisher**       | [CDS](http://cds.unistra.fr) |
+| **Contact**         | [Gregory Mantelet](mailto:gmantelet@astro.unistra.fr) |
+| **Description**     | ADQL queries aiming to test the FROM clause (single table, join, subquery). |
+| **Available tests** | 16 |
+
+
+## Summary
+
+| GLOBAL RESULT             | OK |
+| ------------------------- | ------------------------------------------------------------ |
+| **Successful tests**      | 16 (100%) |
+| **Total duration**        | 0.007311835s |
+| **Average test duration** | 0.456989ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:56 PM |
+# 3. WHERE
+
+
+## About the validation set
+
+| _Key_               | _Value_                                                      |
+| ------------------- | ------------------------------------------------------------ |
+| **Title**           | 3. WHERE |
+| **Origin**          | File (/home/runner/work/lyonetia/lyonetia/src/adql/ivoa/3_where.xml) |
 | **Publisher**       | [CDS](http://cds.unistra.fr) |
 | **Contact**         | [Gregory Mantelet](mailto:gmantelet@astro.unistra.fr) |
 | **Description**     | ADQL queries with simple native (i.e. mandatory) rows constraints. |
@@ -206,18 +127,18 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 10 (100%) |
-| **Total duration**        | 0.003470279s |
-| **Average test duration** | 0.347027ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
-# 3. Math functions
+| **Total duration**        | 0.004649023s |
+| **Average test duration** | 0.464902ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
+# 4. Math functions
 
 
 ## About the validation set
 
 | _Key_               | _Value_                                                      |
 | ------------------- | ------------------------------------------------------------ |
-| **Title**           | 3. Math functions |
-| **Origin**          | File (/home/runner/work/lyonetia/lyonetia/src/adql/ivoa/3_math_functions.xml) |
+| **Title**           | 4. Math functions |
+| **Origin**          | File (/home/runner/work/lyonetia/lyonetia/src/adql/ivoa/4_math_functions.xml) |
 | **Publisher**       | [CDS](http://cds.unistra.fr) |
 | **Contact**         | [Gregory Mantelet](mailto:gmantelet@astro.unistra.fr) |
 | **Description**     | ADQL queries using the mandatory mathematical and trigonometrical functions (cf 2.3 in ADQL-2.1). |
@@ -229,18 +150,18 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 2 (100%) |
-| **Total duration**        | 0.003351379s |
-| **Average test duration** | 1.675689ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
-# 4. Aggregate functions
+| **Total duration**        | 0.004667623s |
+| **Average test duration** | 2.333811ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
+# 5. Aggregate functions
 
 
 ## About the validation set
 
 | _Key_               | _Value_                                                      |
 | ------------------- | ------------------------------------------------------------ |
-| **Title**           | 4. Aggregate functions |
-| **Origin**          | File (/home/runner/work/lyonetia/lyonetia/src/adql/ivoa/4_aggregation.xml) |
+| **Title**           | 5. Aggregate functions |
+| **Origin**          | File (/home/runner/work/lyonetia/lyonetia/src/adql/ivoa/5_aggregation.xml) |
 | **Publisher**       | [CDS](http://cds.unistra.fr) |
 | **Contact**         | [Gregory Mantelet](mailto:gmantelet@astro.unistra.fr) |
 | **Description**     | ADQL queries with aggregate functions. |
@@ -252,18 +173,18 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.028466724s |
-| **Average test duration** | 9.488908ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
-# 5. ORDER BY
+| **Total duration**        | 0.044654217s |
+| **Average test duration** | 14.884739ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
+# 6. ORDER BY
 
 
 ## About the validation set
 
 | _Key_               | _Value_                                                      |
 | ------------------- | ------------------------------------------------------------ |
-| **Title**           | 5. ORDER BY |
-| **Origin**          | File (/home/runner/work/lyonetia/lyonetia/src/adql/ivoa/5_order_by.xml) |
+| **Title**           | 6. ORDER BY |
+| **Origin**          | File (/home/runner/work/lyonetia/lyonetia/src/adql/ivoa/6_order_by.xml) |
 | **Publisher**       | [CDS](http://cds.unistra.fr) |
 | **Contact**         | [Gregory Mantelet](mailto:gmantelet@astro.unistra.fr) |
 | **Description**     | ADQL queries aiming to test the ORDER BY clause. |
@@ -275,9 +196,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.00158559s |
-| **Average test duration** | 0.52853ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 0.001705508s |
+| **Average test duration** | 0.568502ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
 # Optional 1 - Geometries
 
 
@@ -298,9 +219,9 @@
 | GLOBAL RESULT             | 2 FAILED |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 31 (93%) |
-| **Total duration**        | 0.0162931s |
-| **Average test duration** | 0.49373ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 0.022615008s |
+| **Average test duration** | 0.685303ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
 
 
 ## Validation tests
@@ -334,7 +255,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.497097ms
+  * **Duration:** 0.570502ms
 
   * **Status:** FAILED
 
@@ -365,7 +286,7 @@
 
 * **Test:**
 
-  * **Duration:** 0.203499ms
+  * **Duration:** 0.190901ms
 
   * **Status:** FAILED
 
@@ -393,9 +314,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 1 (100%) |
-| **Total duration**        | 7.27396E-4s |
-| **Average test duration** | 0.727396ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 9.39005E-4s |
+| **Average test duration** | 0.939005ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
 # Optional 3. String functions and operators
 
 
@@ -416,9 +337,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 8.13995E-4s |
-| **Average test duration** | 0.271331ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 0.001218205s |
+| **Average test duration** | 0.406068ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
 # Optional 4 - Common Table Expressions
 
 
@@ -439,9 +360,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.001816789s |
-| **Average test duration** | 0.605596ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 0.003351416s |
+| **Average test duration** | 1.117138ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
 # Optional 5 - Set operators
 
 
@@ -462,9 +383,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 10 (100%) |
-| **Total duration**        | 0.006189062s |
-| **Average test duration** | 0.618906ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 0.007637938s |
+| **Average test duration** | 0.763793ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
 # Optional 6 - Type operations
 
 
@@ -485,9 +406,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 7 (100%) |
-| **Total duration**        | 0.003559178s |
-| **Average test duration** | 0.508454ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 0.006852434s |
+| **Average test duration** | 0.978919ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
 # Optional 7 - Conditional functions.
 
 
@@ -508,9 +429,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 4 (100%) |
-| **Total duration**        | 0.001210693s |
-| **Average test duration** | 0.302673ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 0.001388206s |
+| **Average test duration** | 0.347051ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
 # Optional 8 - Unit operations.
 
 
@@ -531,9 +452,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 2 (100%) |
-| **Total duration**        | 9.00794E-4s |
-| **Average test duration** | 0.450397ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 0.001164406s |
+| **Average test duration** | 0.582203ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
 # Optional 9 - Cardinality
 
 
@@ -554,9 +475,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.001261492s |
-| **Average test duration** | 0.420497ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 0.009144444s |
+| **Average test duration** | 3.048148ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
 # Extra 1 - ESO's Obscore queries sample
 
 
@@ -577,6 +498,6 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 44 (100%) |
-| **Total duration**        | 0.0810116s |
-| **Average test duration** | 1.841172ms |
-| **Execution date (UTC)**  | Jan 27, 2023 1:41:56 PM |
+| **Total duration**        | 0.07485926s |
+| **Average test duration** | 1.701346ms |
+| **Execution date (UTC)**  | Jan 27, 2023 5:20:57 PM |
