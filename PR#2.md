@@ -10,57 +10,17 @@
 | **Publisher**       | [Heidelberg GAVO Data Center](http://dc.g-vo.org) |
 | **Contact**         | [Jon Juaristi Campillo](mailto:juaristi@uni-heidelberg.de) |
 | **Description**     | ADQL whitespace and related trivial syntax test queries |
-| **Available tests** | 34 |
+| **Available tests** | 33 |
 
 
 ## Summary
 
-| GLOBAL RESULT             | 1 FAILED |
+| GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
-| **Successful tests**      | 33 (97%) |
-| **Total duration**        | 0.12532246s |
-| **Average test duration** | 3.685954ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
-
-
-## Validation tests
-
-### Listing
-
-|    #    |                    UUID                    |    Status    |
-| :-----: | :----------------------------------------: | :----------: |
-| [33](#33) | [a66c56e6-f18d-11e8-96df-28d244962af0](#33) | [FAILED](#33) |
-
-
-
-### 33
-
-* **UUID:** `a66c56e6-f18d-11e8-96df-28d244962af0`
-
-* **Description:**
-
-  > Order by internal whitespace and stuck sort direction
-
-* **Query:**
-
-  ```sql
-  select * from bar order   by foo asc, 2desc
-  ```
-
-* **ADQL version:** v2.1
-
-* **Expected:** success
-
-* **Test:**
-
-  * **Duration:** 0.698902ms
-
-  * **Status:** FAILED
-
-  * **Error:**
-
-    > Parsing error: Invalid ADQL regular identifier: "2desc"!
-    >  (HINT: If it aims to be a column/table name/alias, you should write it between double quotes.)
+| **Successful tests**      | 33 (100%) |
+| **Total duration**        | 0.11751566s |
+| **Average test duration** | 3.56108ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # 1. SELECT
 
 
@@ -73,17 +33,17 @@
 | **Publisher**       | [CDS](http://cds.unistra.fr) |
 | **Contact**         | [Gregory Mantelet](mailto:gmantelet@astro.unistra.fr) |
 | **Description**     | ADQL queries aiming to test the SELECT clause (column names, *, label/AS, DISTINCT, ...). |
-| **Available tests** | 17 |
+| **Available tests** | 16 |
 
 
 ## Summary
 
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
-| **Successful tests**      | 17 (100%) |
-| **Total duration**        | 0.00544362s |
-| **Average test duration** | 0.320212ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Successful tests**      | 16 (100%) |
+| **Total duration**        | 0.005594603s |
+| **Average test duration** | 0.349662ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # 2. FROM
 
 
@@ -104,9 +64,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 16 (100%) |
-| **Total duration**        | 0.004601516s |
-| **Average test duration** | 0.287594ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.004466302s |
+| **Average test duration** | 0.279143ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # 3. WHERE
 
 
@@ -127,9 +87,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 10 (100%) |
-| **Total duration**        | 0.003296112s |
-| **Average test duration** | 0.329611ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.003508202s |
+| **Average test duration** | 0.35082ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # 4. Math functions
 
 
@@ -150,9 +110,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 2 (100%) |
-| **Total duration**        | 0.003231812s |
-| **Average test duration** | 1.615906ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.003433301s |
+| **Average test duration** | 1.71665ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # 5. Aggregate functions
 
 
@@ -173,9 +133,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.00273601s |
-| **Average test duration** | 0.912003ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.003164802s |
+| **Average test duration** | 1.054934ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # 6. ORDER BY
 
 
@@ -196,9 +156,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.001357505s |
-| **Average test duration** | 0.452501ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.001454301s |
+| **Average test duration** | 0.484767ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # Optional 1 - Geometries
 
 
@@ -216,57 +176,12 @@
 
 ## Summary
 
-| GLOBAL RESULT             | 1 FAILED |
+| GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
-| **Successful tests**      | 32 (96%) |
-| **Total duration**        | 0.02325478s |
-| **Average test duration** | 0.70469ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
-
-
-## Validation tests
-
-### Listing
-
-|    #    |                    UUID                    |    Status    |
-| :-----: | :----------------------------------------: | :----------: |
-| [32](#32) | [1655f288-4d02-11e6-8c9d-819288b39233](#32) | [FAILED](#32) |
-
-
-
-### 32
-
-* **UUID:** `1655f288-4d02-11e6-8c9d-819288b39233`
-
-* **Description:**
-
-  > STC-S
-
-* **Query:**
-
-  ```sql
-  select * from foo where 1=CONTAINS(
-          REGION('Union ICRS (Position 1 2 Intersection (circle  1 2 3 box 1 2 3 4 circle 30 40 2))'),
-  
-          REGION('circle GALACTIC 1 2 3')
-        )
-  ```
-
-* **ADQL version:** v2.1
-
-* **Expected:** success
-
-* **Test:**
-
-  * **Duration:** 2.217408ms
-
-  * **Status:** FAILED
-
-  * **Error:**
-
-    > Parsing error: 2 unsupported expressions!
-    >   - Unsupported region type: "UNION"!
-    >   - Unsupported region type: "INTERSECTION"!
+| **Successful tests**      | 33 (100%) |
+| **Total duration**        | 0.01826821s |
+| **Average test duration** | 0.553582ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # Optional 2 - User Defined Functions
 
 
@@ -287,9 +202,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 2 (100%) |
-| **Total duration**        | 0.002062808s |
-| **Average test duration** | 1.031404ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.002052401s |
+| **Average test duration** | 1.0262ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # Optional 3. String functions and operators
 
 
@@ -310,9 +225,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 8.91304E-4s |
-| **Average test duration** | 0.297101ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 8.348E-4s |
+| **Average test duration** | 0.278266ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # Optional 4 - Common Table Expressions
 
 
@@ -333,9 +248,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 0.001850206s |
-| **Average test duration** | 0.616735ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.001686501s |
+| **Average test duration** | 0.562167ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # Optional 5 - Set operators
 
 
@@ -356,9 +271,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 10 (100%) |
-| **Total duration**        | 0.00557002s |
-| **Average test duration** | 0.557002ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.005379803s |
+| **Average test duration** | 0.53798ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # Optional 6 - Type operations
 
 
@@ -379,9 +294,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 7 (100%) |
-| **Total duration**        | 0.003233812s |
-| **Average test duration** | 0.461973ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.003868502s |
+| **Average test duration** | 0.552643ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # Optional 7 - Conditional functions.
 
 
@@ -402,9 +317,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 4 (100%) |
-| **Total duration**        | 0.001015004s |
-| **Average test duration** | 0.253751ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.001026s |
+| **Average test duration** | 0.2565ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # Optional 8 - Unit operations.
 
 
@@ -425,9 +340,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 2 (100%) |
-| **Total duration**        | 8.32703E-4s |
-| **Average test duration** | 0.416351ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 7.95001E-4s |
+| **Average test duration** | 0.3975ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # Optional 9 - Cardinality
 
 
@@ -448,26 +363,9 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 3 (100%) |
-| **Total duration**        | 7.89403E-4s |
-| **Average test duration** | 0.263134ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
-
-
-## Summary
-
-| GLOBAL RESULT             | OK |
-| ------------------------- | ------------------------------------------------------------ |
-| **Successful tests**      | 0 (100%) |
-| **Total duration**        | 0.0s |
-| **Average test duration** | 0.0ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
-
-
-
-## General errors
-
-* Error #1:
-  > Incorrect XML syntax! Cause: org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Content is not allowed in prolog.
+| **Total duration**        | 7.91001E-4s |
+| **Average test duration** | 0.263667ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
 # Extra 1 - ESO's Obscore queries sample
 
 
@@ -488,6 +386,6 @@
 | GLOBAL RESULT             | OK |
 | ------------------------- | ------------------------------------------------------------ |
 | **Successful tests**      | 44 (100%) |
-| **Total duration**        | 0.059623215s |
-| **Average test duration** | 1.355073ms |
-| **Execution date (UTC)**  | Feb 3, 2023 3:52:15 PM |
+| **Total duration**        | 0.03930012s |
+| **Average test duration** | 0.893184ms |
+| **Execution date (UTC)**  | Mar 15, 2023 10:46:40 AM |
